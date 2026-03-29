@@ -1,0 +1,83 @@
+{
+  "theme": "light",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "brand_name": "Veritas Text",
+  "fonts": {
+    "headings": "Cabinet Grotesk",
+    "body": "IBM Plex Sans",
+    "monospace": "JetBrains Mono"
+  },
+  "typography": {
+    "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter font-black uppercase",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-bold",
+    "h3": "text-xl sm:text-2xl font-bold",
+    "h4": "text-lg sm:text-xl font-medium",
+    "body": "text-base leading-relaxed text-gray-800",
+    "small_caps": "uppercase text-xs tracking-[0.2em] font-medium"
+  },
+  "colors": {
+    "background": "#F8F9FA",
+    "foreground": "#0A0A0A",
+    "surface": "#FFFFFF",
+    "surface_hover": "#F1F3F5",
+    "border": "#DEE2E6",
+    "primary": "#0A0A0A",
+    "primary_text": "#FFFFFF",
+    "real_indicator": "#0033CC",
+    "fake_indicator": "#E63946",
+    "muted_text": "#6C757D"
+  },
+  "layout_and_spacing": {
+    "padding_scale": "p-6 p-8 p-12 p-16 p-24",
+    "radius": "rounded-none",
+    "shadows": "shadow-none",
+    "grid_strategy": "Control Room Grid (Dense, rigid, 1px visible borders)",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-x border-gray-200 min-h-screen bg-white"
+  },
+  "surface_styles": {
+    "header": "border-b border-gray-200 bg-white/90 backdrop-blur-xl sticky top-0 z-50",
+    "tool_container": "border border-gray-200 bg-white grid grid-cols-1 lg:grid-cols-3 divide-y lg:divide-y-0 lg:divide-x divide-gray-200",
+    "input_area": "col-span-1 lg:col-span-2 p-8",
+    "results_area": "col-span-1 bg-gray-50 p-8",
+    "input_field": "w-full min-h-[300px] bg-transparent border-0 focus:ring-0 resize-none font-mono text-lg outline-none",
+    "button": "bg-black text-white hover:bg-gray-800 px-8 py-4 uppercase tracking-[0.2em] text-xs font-bold transition-colors w-full"
+  },
+  "components": {
+    "textarea": {
+      "strategy": "No-border brutalist. The parent container handles the structure.",
+      "styles": "focus:outline-none focus:ring-0 placeholder:text-gray-400 font-mono text-base bg-transparent p-0 border-none",
+      "test_id": "news-input-textarea"
+    },
+    "button": {
+      "styles": "bg-black text-white hover:bg-black/90 px-6 py-4 font-bold tracking-widest text-xs uppercase transition-transform active:scale-95 flex items-center justify-center gap-2",
+      "test_id": "analyze-button"
+    },
+    "result_badge_real": {
+      "styles": "bg-[#0033CC] text-white px-4 py-2 text-sm font-bold uppercase tracking-widest flex items-center gap-2",
+      "test_id": "result-badge-real"
+    },
+    "result_badge_fake": {
+      "styles": "bg-[#E63946] text-white px-4 py-2 text-sm font-bold uppercase tracking-widest flex items-center gap-2",
+      "test_id": "result-badge-fake"
+    }
+  },
+  "images_and_media": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1705762893650-786e65257cb8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMG1pbmltYWwlMjB3aGl0ZXxlbnwwfHx8fDE3NzQ1MTc2NDJ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Minimal abstract paper texture to use as a very faint 5% opacity overlay on the background for slight texture, breaking the digital flatness."
+    }
+  },
+  "animation": {
+    "interaction": "Micro-interactions on buttons (scale-95), rapid slide-down for results. No slow fades. Keep it feeling like high-performance software."
+  },
+  "instructions_to_main_agent": [
+    "Install custom fonts: Cabinet Grotesk (from Fontshare/Google), IBM Plex Sans, and JetBrains Mono.",
+    "Use Phosphor icons (e.g., Warning, CheckCircle, TextT) via @phosphor-icons/react or standard HTML/SVG if pure Flask.",
+    "Implement the UI as a solid two-panel view (Left: Input, Right: Results) for a professional tool feel.",
+    "Borders are critical. Every container, widget, and input section should have visible 1px borders (#DEE2E6) and 0px border-radius.",
+    "Do not use card shadows. Rely on borders and background contrast to separate content.",
+    "Ensure all interactive elements and inputs have the specified `data-testid` values for testing.",
+    "The analysis result should display the outcome clearly ('FAKE' or 'REAL') in their respective colors.",
+    "Adhere to the JS frontend requirement (.js files, not .tsx)."
+  ]
+}
